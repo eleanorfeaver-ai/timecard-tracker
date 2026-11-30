@@ -1,3 +1,26 @@
+# Publish your Comms timecard tracker on GitHub Pages
+
+## Upload to your GitHub project
+
+1. Extract this ZIP on your computer.
+2. Open the extracted `comms-tracker` folder.
+3. In your GitHub repository, select **Add file → Upload files**.
+4. Upload `index.html`, `README.md`, and `.nojekyll` into the repository root, then commit the files. `.nojekyll` is an optional empty file; the app also works without it.
+5. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select your branch (usually `main`) and **/(root)**, then save.
+6. Once deployment finishes, use the website link shown in Pages settings, usually `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
+
+If your repository already has a website, put `index.html` inside a `comms-tracker` subfolder of its published directory instead of replacing its existing home page. Open `/comms-tracker/` on that website. This app needs no build command, packages, API keys, or server.
+
+## Bring back your saved timecards
+
+Open the published tracker, choose **Restore JSON**, and select your `comms-tracker-2026-11-25.json` backup. Restore replaces the tracker data currently saved in that browser, so back up any new entries first. Older weeks remain accessible using the week arrows. Do not upload your JSON backup to the GitHub repository.
+
+## Embed in Notion
+
+In Notion type `/embed`, paste the published website URL, and choose **Embed link**. Test adding a task and reloading the Notion page to confirm saving works in your browser. Browser storage may be separate between the embedded tracker and the website opened directly; restore your JSON in the context you plan to use.
+
+---
+
 # Comms timekeeping — live task tracker
 
 A self-contained HTML/CSS/JavaScript recreation of your dark weekly tracker. No installation, API keys, or external code dependencies.
@@ -39,7 +62,7 @@ Use Back up JSON regularly. Clearing browser data, using private browsing, or st
 
 Use one active tracker window at a time. Tabs on the same origin listen for changes, but this is not a multi-user system and simultaneous actions can overwrite one another. If you need cross-device or team synchronization, the app needs an authenticated backend; this version does not include one.
 
-The source code contains task names from your screenshot. If publishing the file on a publicly accessible host, edit those starter names first if they should not be public. Subsequent locally entered tasks are not sent to the host by this app.
+New installations contain no tasks or personal timecard records. Tasks entered or restored in your browser are not uploaded to GitHub by this app. Keep JSON backups out of your published repository.
 
 ## Customize
 
