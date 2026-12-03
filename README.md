@@ -1,4 +1,4 @@
-# Publish your Comms timecard tracker on GitHub Pages
+# Publish your timecard tracker on GitHub Pages
 
 ## Upload to your GitHub project
 
@@ -76,9 +76,7 @@ Back up JSON in the old tracker before replacing the hosted index.html. Keep the
 
 Task IDs now work in browsers and embedded contexts where crypto.randomUUID is unavailable. The task form shows the target week and pins new tasks to that week. Saving clears list filters so the saved task is visible. You can add, edit, and save tasks in past, current, and future weeks; live timers remain limited to the current week.
 
-## Daily totals in tenths — Duke conversion
-
-The timesheet has a bottom row labeled Daily total (tenths of an hour), with a value under each day. Each day's exact time across the filtered tasks is added before conversion; completed minutes are converted using https://finance.duke.edu/payroll/reference/tenths/ . Residual seconds remain in the tracked time.
+## Daily totals in tenths conversion
 
 The bottom-right weekly value sums all seven converted daily totals, including hidden weekends. Filters affect totals. CSV exports include all seven days and the same bottom row; individual task durations remain in exact decimal hours.
 
