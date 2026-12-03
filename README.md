@@ -21,7 +21,7 @@ In Notion type `/embed`, paste the published website URL, and choose **Embed lin
 
 ---
 
-# Comms timekeeping — live task tracker
+# Timekeeping — live task tracker
 
 A self-contained HTML/CSS/JavaScript recreation of your dark weekly tracker. No installation, API keys, or external code dependencies.
 
